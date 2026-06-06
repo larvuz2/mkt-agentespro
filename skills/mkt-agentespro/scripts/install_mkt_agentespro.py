@@ -5,6 +5,7 @@ from pathlib import Path
 SKILL_NAME="mkt-agentespro"; SKILL_CATEGORY="marketing"
 TEAM_PROFILES={
 "mkt-agentespro":"Marketing-team orchestrator for agentesPRO. Turns objectives into brand/content/SEO/social/growth/analytics/ops tasks with approval gates.",
+"cmo-agentespro":"Executive marketing lead alias for MKT-agentespro. Owns brand, demand generation, SEO, social, content, growth, analytics, and responsible approvals.",
 "brand-agentespro":"Positioning and voice specialist. Owns brand clarity, claims, objections, and campaign angle.",
 "content-agentespro":"Content producer. Drafts posts, scripts, articles, newsletters, case studies, and repurposing packs.",
 "seo-agentespro":"SEO strategist. Creates keyword clusters, page briefs, metadata, FAQ, and internal linking plans.",

@@ -55,7 +55,7 @@ test -f "$tmpdir/skills/marketing/mkt-agentespro/SKILL.md"
 
 ## Core team
 
-- **MKT-agentespro** — orchestrator / marketing lead
+- **MKT-agentespro / CMO-agentespro** — orchestrator / executive marketing lead
 - **Brand-agentespro** — positioning and voice
 - **Content-agentespro** — posts, articles, scripts, newsletters, case studies
 - **SEO-agentespro** — keywords, page briefs, metadata, internal links

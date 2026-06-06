@@ -6,7 +6,7 @@ One umbrella skill: `mkt-agentespro`. The specialist profiles are roles under th
 
 ## Default team
 
-- **MKT-agentespro** — orchestrator / marketing lead. Owns objective, audience, channel plan, task breakdown, approvals, measurement.
+- **MKT-agentespro / CMO-agentespro** — orchestrator / executive marketing lead. Owns objective, audience, channel plan, task breakdown, approvals, measurement.
 - **Brand-agentespro** — positioning, voice, offer narrative, objections, claim discipline.
 - **Content-agentespro** — content assets: posts, articles, scripts, carousels, case studies, newsletters.
 - **SEO-agentespro** — keyword clusters, page briefs, metadata, internal linking, search intent.
